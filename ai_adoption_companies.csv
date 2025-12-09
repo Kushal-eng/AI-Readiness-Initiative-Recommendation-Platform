@@ -1,0 +1,31 @@
+company_id,company_name,country,region,industry,company_size,revenue_musd,ai_adoption_stage,primary_use_case,ai_budget_musd,leadership_support,data_maturity,automation_level,has_data_team,pain_point
+1,Northstar Retail,USA,North America,Retail,Medium,120,Exploring,Customer Support,0.5,3,2,2,No,High support volume
+2,FinEdge Bank,USA,North America,Finance,Enterprise,950,Pilot,Risk Scoring,3.2,4,3,3,Yes,Manual credit checks
+3,HealthFirst Clinics,UK,Europe,Healthcare,Large,400,Scaling,Operations Optimization,2.1,5,4,4,Yes,Slow patient workflows
+4,CloudAxis Software,USA,North America,SaaS,Medium,80,Mature,Product Personalization,1.8,5,5,5,Yes,Need better user engagement
+5,GreenLine Logistics,Germany,Europe,Logistics,Large,320,Exploring,Route Optimization,0.7,3,3,2,No,Fuel costs increasing
+6,BrightLearn Education,India,APAC,Education,Medium,60,Pilot,Student Analytics,0.4,4,3,3,No,Dropout risk not predicted
+7,OmniCare Insurance,USA,North America,Insurance,Enterprise,1100,Scaling,Claims Automation,2.7,5,4,4,Yes,Slow claim processing
+8,MetroMart Superstores,Canada,North America,Retail,Enterprise,780,Exploring,Demand Forecasting,0.9,3,2,3,No,Inventory mismatches
+9,NeoTech Devices,Japan,APAC,Manufacturing,Large,500,Mature,Quality Inspection,2.5,5,4,5,Yes,Defect detection delays
+10,Sunrise Hotels,Spain,Europe,Hospitality,Large,260,No AI,Customer Support,0,2,1,1,No,High call center load
+11,SwiftPay Fintech,USA,North America,Finance,Medium,140,Scaling,Fraud Detection,1.6,4,4,4,Yes,Card fraud incidents
+12,UrbanMove Mobility,France,Europe,Transportation,Medium,90,Pilot,Dynamic Pricing,0.6,3,3,3,No,Low ride utilization
+13,AlphaSteel Corp,Brazil,South America,Manufacturing,Enterprise,880,Exploring,Operations Optimization,0.8,3,2,2,No,Unplanned downtime
+14,MedNova Pharma,Switzerland,Europe,Healthcare,Enterprise,1200,Mature,Research Analytics,3,5,5,4,Yes,Slow trial analysis
+15,InspireHR Solutions,India,APAC,HR Services,Small,18,Exploring,HR & Talent,0.1,3,2,2,No,Manual candidate screening
+16,BlueWave Telecom,UK,Europe,Telecom,Large,600,Scaling,Customer Churn Prediction,1.9,4,4,3,Yes,High churn rate
+17,AgroSmart Farms,India,APAC,Agriculture,Medium,55,Pilot,Yield Prediction,0.3,4,3,3,No,Weather impact uncertainty
+18,CityGov Services,USA,North America,Public Sector,Large,430,Exploring,Citizen Support,0.2,2,2,2,No,Slow query resolution
+19,PixelForge Studios,USA,North America,Media,Small,22,Mature,Content Generation,0.7,5,4,4,Yes,Need faster content production
+20,ClearPath Consulting,Germany,Europe,Professional Services,Small,30,Pilot,Knowledge Search,0.2,4,3,3,No,Slow proposal creation
+21,ZenLife Health,Australia,APAC,Healthcare,Medium,70,Scaling,Customer Support,0.9,4,4,3,Yes,Patient query backlog
+22,PrimeBuild Construction,UAE,Middle East,Construction,Large,340,No AI,Operations Optimization,0,2,1,1,No,Project delays
+23,ShopEasy Online,USA,North America,Ecommerce,Medium,150,Scaling,Product Recommendation,1.4,5,4,4,Yes,Low repeat purchase rate
+24,SecureGate Cyber,Israel,Middle East,Cybersecurity,Medium,95,Pilot,Threat Detection,0.8,4,3,3,Yes,Slow incident response
+25,FreshBite Foods,India,APAC,Food & Beverage,Medium,65,Exploring,Demand Forecasting,0.4,3,2,2,No,Perishable waste
+26,OrbitAir Airlines,USA,North America,Travel,Enterprise,1300,Scaling,Dynamic Pricing,2.3,4,4,4,Yes,Low route profitability
+27,SmartGrid Energy,Netherlands,Europe,Energy,Large,520,Pilot,Load Forecasting,0.9,4,3,3,Yes,Unstable demand patterns
+28,DataSphere Analytics,USA,North America,Professional Services,Medium,85,Mature,Data Services,1.5,5,5,5,Yes,Need scalable delivery
+29,HomeNest Realty,Canada,North America,Real Estate,Small,25,Exploring,Sales & Marketing,0.1,3,2,2,No,Low lead conversion
+30,QuickMed Labs,USA,North America,Healthcare,Medium,160,Pilot,Diagnostics Support,1,4,3,3,Yes,Delayed test reporting

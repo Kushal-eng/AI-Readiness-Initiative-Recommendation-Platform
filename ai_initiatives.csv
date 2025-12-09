@@ -1,0 +1,16 @@
+initiative_id,initiative_name,industry_focus,pain_area,description,complexity,expected_impact,min_readiness_level,typical_owner
+1,Customer Support Chatbot,Any,Customer Support,Automate responses to common customer queries and reduce support load,Medium,High,Low,Head of Customer Support
+2,Ticket Triage Automation,Telecom,Customer Support,Automatically classify and route support tickets to the right teams,Medium,Medium,Medium,Head of Operations
+3,Claims Document Extraction,Insurance,Operations,Use AI to extract data from claims documents and reduce manual entry,High,High,Medium,Claims Director
+4,Demand Forecasting Engine,Retail,Demand Forecasting,Forecast product demand to optimize inventory levels,Medium,High,Medium,Supply Chain Lead
+5,Dynamic Pricing Optimization,Travel,Demand Forecasting,Adjust prices based on demand patterns to improve revenue,High,High,High,Revenue Manager
+6,Fraud Detection Model,Finance,Risk Scoring,Detect suspicious transactions and flag potential fraud,High,High,High,Risk & Compliance Head
+7,Quality Inspection Vision System,Manufacturing,Quality,Use computer vision to detect defects on the production line,High,High,Medium,Plant Manager
+8,Churn Prediction Model,Telecom,Customer Retention,Identify customers likely to churn so retention teams can act,Medium,High,Medium,CRM Manager
+9,Yield Prediction Analytics,Agriculture,Operations,Forecast crop yield using weather and soil data,Medium,Medium,Low,Farm Operations Lead
+10,Student Risk Analytics,Education,Student Analytics,Identify students at risk of dropping out early,Medium,Medium,Low,Academic Director
+11,Knowledge Search Assistant,Professional Services,Knowledge Search,Search internal documents quickly to support consultants,Low,Medium,Low,Engagement Manager
+12,Content Generation Assistant,Media,Content,Assist teams in creating first drafts of marketing or media content,Low,Medium,Low,Creative Director
+13,AI-Powered Sales Recommendation,Ecommerce,Sales & Marketing,Recommend products based on user behavior to increase cart value,Medium,High,Medium,Head of Ecommerce
+14,Operations Control Tower,Logistics,Operations,Centralize operational metrics and alerts for real time decision making,High,High,High,COO
+15,Patient Query Assistant,Healthcare,Customer Support,Help answer common patient questions and route them correctly,Medium,High,Medium,Patient Experience Head
